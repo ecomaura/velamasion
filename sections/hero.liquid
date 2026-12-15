@@ -9,18 +9,17 @@
     {%- if section.settings.button2_label != blank -%}<a class="btn {% if full %}btn--light{% endif %}" href="{{ section.settings.button2_link | default: '#' }}">{{ section.settings.button2_label }}</a>{%- endif -%}
   </div>
 {%- endcapture -%}
-{%- capture hero_img -%}{% render 'media', image: section.settings.image, alt: section.settings.image_alt, loading: 'eager', sizes: '(min-width: 960px) 50vw, 100vw' %}{%- endcapture -%}
 
 {%- if full -%}
-<section class="hero hero--full">
-  <div class="hero-bg media">{{ hero_img }}</div>
+{%- if section.settings.image != blank -%}{%- assign hero_bg = section.settings.image | image_url: width: 2400 -%}{%- endif -%}
+<section class="hero hero--full"{% if hero_bg != blank %} style="--hero-image:url('{{ hero_bg }}')"{% endif %}>
   <div class="hero-inner container"><div class="hero-copy">{{ copy }}</div></div>
 </section>
 {%- else -%}
 <section class="hero hero--split">
   <div class="hero-inner container">
     <div class="hero-copy">{{ copy }}</div>
-    <div class="framed"><div class="hero-media media">{{ hero_img }}</div></div>
+    <div class="framed"><div class="hero-media media">{% render 'media', image: section.settings.image, alt: section.settings.image_alt, loading: 'eager', sizes: '(min-width: 960px) 50vw, 100vw' %}</div></div>
   </div>
 </section>
 {%- endif -%}
@@ -29,10 +28,10 @@
 {
   "name": "Hero",
   "settings": [
-    { "type": "select", "id": "layout", "label": "Layout", "default": "split", "options": [
+    { "type": "select", "id": "layout", "label": "Layout", "default": "full", "options": [
       { "value": "split", "label": "Split – text on ivory, image beside" },
       { "value": "full", "label": "Full-bleed image" } ] },
-    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "image_picker", "id": "image", "label": "Background image" },
     { "type": "text", "id": "image_alt", "label": "Image description (alt text)" },
     { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Signature Collection" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "Make room for the moments that matter." },

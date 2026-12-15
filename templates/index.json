@@ -1,6 +1,6 @@
 {
   "sections": {
-    "hero": { "type": "hero", "settings": { "layout": "split" } },
+    "hero": { "type": "hero", "settings": { "layout": "full" } },
     "featured": { "type": "featured-collection", "settings": { "bg": "ivory", "products_count": 4, "columns": 4 } },
     "highlights": {
       "type": "icon-strip",

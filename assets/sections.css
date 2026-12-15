@@ -17,10 +17,7 @@
 .hero-copy p{font-size:1.1rem;color:var(--c-muted);margin-bottom:36px}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap}
 .hero-media{aspect-ratio:4/5;max-height:82svh;width:100%}
-.hero--full{position:relative;min-height:min(88svh,860px);display:flex;align-items:flex-end;background:var(--c-primary);color:var(--c-on-primary)}
-.hero-bg{position:absolute;inset:0;background:var(--c-primary)}
-.hero-bg::after{background:linear-gradient(to top,rgba(20,42,31,.82),rgba(20,42,31,.1) 62%)}
-.hero-bg .media-placeholder{fill:var(--c-primary-light);background:var(--c-primary)}
+.hero--full{position:relative;min-height:min(88svh,860px);display:flex;align-items:flex-end;color:var(--c-on-primary);background-color:var(--c-primary);background-image:linear-gradient(to top,rgba(20,42,31,.82),rgba(20,42,31,.1) 62%),var(--hero-image,none);background-size:cover;background-position:center;background-repeat:no-repeat}
 .hero--full .hero-inner{position:relative;z-index:2;padding-block:0 clamp(56px,9vw,110px);max-width:var(--maxw)}
 .hero--full .hero-copy{max-width:780px}
 .hero--full h1{color:var(--c-on-primary)}
