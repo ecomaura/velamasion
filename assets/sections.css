@@ -288,3 +288,11 @@ table.acct-table{width:100%;border-collapse:collapse;font-size:.92rem}
 .pw .btn{border-color:var(--c-accent);color:var(--c-on-primary)}
 .pw .btn--solid{background:var(--c-accent);color:var(--c-primary)}
 .pw .form-msg{color:var(--c-text)}
+
+/* Hero on mobile: image anchored center-right, text block centered */
+@media(max-width:768px){
+  .hero--full{background-position:right center}
+  .hero--full .hero-inner{padding-inline:20px;display:flex;justify-content:center}
+  .hero--full .hero-copy{margin-inline:auto;text-align:center;max-width:100%}
+  .hero--full .hero-btns{justify-content:center}
+}
