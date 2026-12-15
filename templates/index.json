@@ -1,57 +1,283 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
-    "hero": { "type": "hero", "settings": { "layout": "full" } },
-    "featured": { "type": "featured-collection", "settings": { "bg": "ivory", "products_count": 4, "columns": 4 } },
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "layout": "full",
+        "image": "shopify://shop_images/Luxury_Christmas_Candle_Niche.png",
+        "image_alt": "",
+        "eyebrow": "Signature Collection",
+        "heading": "Make room for the moments that matter.",
+        "text": "Thoughtfully crafted fragrances that transform everyday spaces into meaningful experiences.",
+        "button_label": "Explore the collection",
+        "button_link": "",
+        "button2_label": "Our story",
+        "button2_link": ""
+      }
+    },
+    "featured": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "Shop",
+        "heading": "The Signature Collection",
+        "text": "Four fragrances, each built around a feeling.",
+        "collection": "",
+        "products_count": 4,
+        "columns": 4,
+        "button_label": "Shop all",
+        "bg": "ivory"
+      }
+    },
     "highlights": {
       "type": "icon-strip",
       "blocks": {
-        "h1": { "type": "item", "settings": { "icon": "leaf", "title": "Soy wax", "text": "7 oz amber jar" } },
-        "h2": { "type": "item", "settings": { "icon": "sparkle", "title": "Clean fragrance", "text": "As stated on the label" } },
-        "h3": { "type": "item", "settings": { "icon": "pin", "title": "Poured in India", "text": "Vela Maison" } },
-        "h4": { "type": "item", "settings": { "icon": "gift", "title": "Free shipping", "text": "On orders above ₹999" } }
+        "h1": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "title": "Soy wax",
+            "text": "7 oz amber jar"
+          }
+        },
+        "h2": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Clean fragrance",
+            "text": "As stated on the label"
+          }
+        },
+        "h3": {
+          "type": "item",
+          "settings": {
+            "icon": "pin",
+            "title": "Poured in India",
+            "text": "Vela Maison"
+          }
+        },
+        "h4": {
+          "type": "item",
+          "settings": {
+            "icon": "gift",
+            "title": "Free shipping",
+            "text": "On orders above ₹999"
+          }
+        }
       },
-      "block_order": ["h1", "h2", "h3", "h4"],
-      "settings": { "bg": "alt" }
+      "block_order": [
+        "h1",
+        "h2",
+        "h3",
+        "h4"
+      ],
+      "settings": {
+        "bg": "alt"
+      }
     },
     "families": {
       "type": "fragrance-families",
       "blocks": {
-        "f1": { "type": "family", "settings": { "title": "Floral & soft", "subtitle": "Cherry Blossom · Royal Rose", "link": "/collections/all" } },
-        "f2": { "type": "family", "settings": { "title": "Warm & rich", "subtitle": "Amber", "link": "/collections/all" } },
-        "f3": { "type": "family", "settings": { "title": "Earthy & woody", "subtitle": "Patchouli", "link": "/collections/all" } }
+        "f1": {
+          "type": "family",
+          "settings": {
+            "title": "Floral & soft",
+            "subtitle": "Cherry Blossom · Royal Rose",
+            "link": "/collections/all"
+          }
+        },
+        "f2": {
+          "type": "family",
+          "settings": {
+            "title": "Warm & rich",
+            "subtitle": "Amber",
+            "link": "/collections/all"
+          }
+        },
+        "f3": {
+          "type": "family",
+          "settings": {
+            "title": "Earthy & woody",
+            "subtitle": "Patchouli",
+            "link": "/collections/all"
+          }
+        }
       },
-      "block_order": ["f1", "f2", "f3"],
-      "settings": { "bg": "ivory" }
+      "block_order": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "settings": {
+        "eyebrow": "Find your fragrance",
+        "heading": "More than a fragrance. A feeling.",
+        "text": "Each candle is built around a feeling: softness, warmth, elegance, depth. Choose the atmosphere your space needs.",
+        "caption": "",
+        "image_left": false,
+        "bg": "ivory"
+      }
     },
     "elements": {
       "type": "image-columns",
       "blocks": {
-        "e1": { "type": "column", "settings": { "title": "Air", "text": "Air gives us freedom." } },
-        "e2": { "type": "column", "settings": { "title": "Earth", "text": "Earth gives us grounding." } },
-        "e3": { "type": "column", "settings": { "title": "Water", "text": "Water gives us peace." } },
-        "e4": { "type": "column", "settings": { "title": "Fire", "text": "Fire gives us passion." } }
+        "e1": {
+          "type": "column",
+          "settings": {
+            "title": "Air",
+            "text": "Air gives us freedom."
+          }
+        },
+        "e2": {
+          "type": "column",
+          "settings": {
+            "title": "Earth",
+            "text": "Earth gives us grounding."
+          }
+        },
+        "e3": {
+          "type": "column",
+          "settings": {
+            "title": "Water",
+            "text": "Water gives us peace."
+          }
+        },
+        "e4": {
+          "type": "column",
+          "settings": {
+            "title": "Fire",
+            "text": "Fire gives us passion."
+          }
+        }
       },
-      "block_order": ["e1", "e2", "e3", "e4"],
-      "settings": { "bg": "alt" }
+      "block_order": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "settings": {
+        "eyebrow": "Four elements",
+        "heading": "Every element tells a story.",
+        "columns": 4,
+        "bg": "alt"
+      }
     },
     "gallery": {
       "type": "gallery",
-      "blocks": { "g1": { "type": "image" }, "g2": { "type": "image" }, "g3": { "type": "image" } },
-      "block_order": ["g1", "g2", "g3"],
-      "settings": { "bg": "ivory" }
+      "blocks": {
+        "g1": {
+          "type": "image",
+          "settings": {
+            "alt": ""
+          }
+        },
+        "g2": {
+          "type": "image",
+          "settings": {
+            "alt": ""
+          }
+        },
+        "g3": {
+          "type": "image",
+          "settings": {
+            "alt": ""
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "settings": {
+        "eyebrow": "In the home",
+        "heading": "Create your own atmosphere.",
+        "bg": "ivory"
+      }
     },
-    "story": { "type": "image-with-text", "settings": { "bg": "alt", "image_left": true } },
+    "story": {
+      "type": "image-with-text",
+      "settings": {
+        "image_alt": "",
+        "image_left": true,
+        "eyebrow": "Our story",
+        "heading": "Crafted for the moments you remember.",
+        "text": "<p>A fragrance can turn an ordinary hour into a ritual. Each candle is made to become part of the way you start, pause and end your day.</p>",
+        "button_label": "Discover the Maison",
+        "button_link": "",
+        "bg": "alt"
+      }
+    },
     "reviews": {
       "type": "reviews",
       "blocks": {
-        "r1": { "type": "review", "settings": { "name": "Customer name", "product": "Amber", "quote": "It changed how my evenings feel. The room is warmer the moment it is lit." } },
-        "r2": { "type": "review", "settings": { "name": "Customer name", "product": "Cherry Blossom", "quote": "The jar looks as good as it smells. It lives on my coffee table now." } },
-        "r3": { "type": "review", "settings": { "name": "Customer name", "product": "Royal Rose", "quote": "A gift I wish I had kept for myself. Elegant from the label to the lid." } }
+        "r1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "It changed how my evenings feel. The room is warmer the moment it is lit.",
+            "name": "Customer name",
+            "product": "Amber"
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "The jar looks as good as it smells. It lives on my coffee table now.",
+            "name": "Customer name",
+            "product": "Cherry Blossom"
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "quote": "A gift I wish I had kept for myself. Elegant from the label to the lid.",
+            "name": "Customer name",
+            "product": "Royal Rose"
+          }
+        }
       },
-      "block_order": ["r1", "r2", "r3"],
-      "settings": { "bg": "ivory", "text": "Sample reviews. Replace with your own." }
+      "block_order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "settings": {
+        "eyebrow": "Testimonials",
+        "heading": "Kind words",
+        "text": "Sample reviews. Replace with your own.",
+        "bg": "ivory"
+      }
     },
-    "newsletter": { "type": "newsletter", "settings": { "bg": "forest" } }
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "eyebrow": "The journal",
+        "heading": "A little warmth in your inbox.",
+        "text": "Discover new fragrances, thoughtful rituals, and moments worth slowing down for.",
+        "bg": "forest"
+      }
+    }
   },
-  "order": ["hero", "featured", "highlights", "families", "elements", "gallery", "story", "reviews", "newsletter"]
+  "order": [
+    "hero",
+    "featured",
+    "highlights",
+    "families",
+    "elements",
+    "gallery",
+    "story",
+    "reviews",
+    "newsletter"
+  ]
 }
