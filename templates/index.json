@@ -194,21 +194,21 @@
         "g1": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Warm_Winter_Candle_Breakfast.png",
+            "image": "shopify://shop_images/Cozy_Christmas_Candle_Display.png",
             "alt": ""
           }
         },
         "g2": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Royal_Rose_Holiday_Table_Glow.png",
+            "image": "shopify://shop_images/Vanilla_Orchid_Candle_Bedside_Glow.png",
             "alt": ""
           }
         },
         "g3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Cozy_Oud_Candle_Winter_Still_Life.png",
+            "image": "shopify://shop_images/Midnight_Espresso_by_the_Fireside.png",
             "alt": ""
           }
         }
@@ -227,6 +227,7 @@
     "story": {
       "type": "image-with-text",
       "settings": {
+        "image": "shopify://shop_images/VelA_Maison_Oud_Saffron_Pouring_Workshop.png",
         "image_alt": "",
         "image_left": true,
         "eyebrow": "Our story",
