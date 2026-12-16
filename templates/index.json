@@ -89,27 +89,45 @@
         "f1": {
           "type": "family",
           "settings": {
-            "image": "shopify://shop_images/Snow-Kissed_Blossoms_and_Rosebud.png",
-            "title": "Floral & soft",
-            "subtitle": "Cherry Blossom · Royal Rose",
+            "image": "shopify://shop_images/Snow-Dusted_Pinecones_and_Evergreen_Branches.png",
+            "title": "Fresh & green",
+            "subtitle": "Forest Sage",
             "link": "/collections/all"
           }
         },
         "f2": {
           "type": "family",
           "settings": {
-            "image": "shopify://shop_images/Cozy_Citrus_and_Cinnamon_Holiday_Still_Life.png",
-            "title": "Warm & rich",
-            "subtitle": "Amber",
+            "image": "shopify://shop_images/Luxurious_Amber_Candle_by_the_Fire.png",
+            "title": "Dark & cozy",
+            "subtitle": "Midnight Espresso",
             "link": "/collections/all"
           }
         },
         "f3": {
           "type": "family",
           "settings": {
-            "image": "shopify://shop_images/Snow-Dusted_Pinecones_and_Evergreen_Branches.png",
-            "title": "Earthy & woody",
-            "subtitle": "Patchouli",
+            "image": "shopify://shop_images/Snow-Kissed_Blossoms_and_Rosebud.png",
+            "title": "Soft & floral",
+            "subtitle": "Vanilla Orchid",
+            "link": "/collections/all"
+          }
+        },
+        "f4": {
+          "type": "family",
+          "settings": {
+            "image": "shopify://shop_images/Warm_Oud_Patchouli_Holiday_Candle.png",
+            "title": "Deep & luxurious",
+            "subtitle": "Oud Saffron",
+            "link": "/collections/all"
+          }
+        },
+        "f5": {
+          "type": "family",
+          "settings": {
+            "image": "shopify://shop_images/Cozy_Citrus_and_Cinnamon_Holiday_Still_Life.png",
+            "title": "Limited Edition Christmas",
+            "subtitle": "Frosted Pine · Winter Spice",
             "link": "/collections/all"
           }
         }
@@ -117,12 +135,14 @@
       "block_order": [
         "f1",
         "f2",
-        "f3"
+        "f3",
+        "f4",
+        "f5"
       ],
       "settings": {
         "eyebrow": "Find your fragrance",
         "heading": "More than a fragrance. A feeling.",
-        "text": "Each candle is built around a feeling: softness, warmth, elegance, depth. Choose the atmosphere your space needs.",
+        "text": "Four signature scents, plus a limited edition Christmas pair. Each candle is built around a feeling. Choose the atmosphere your space needs.",
         "image": "shopify://shop_images/Luxurious_Christmas_Candlelight_Still_Life.png",
         "caption": "",
         "image_left": false,
