@@ -19,7 +19,7 @@
         "heading": "Frosted Pine & Winter Spice.",
         "text": "Two festive scents, poured in limited batches for the season. Crisp, woodland Frosted Pine and warm, cozy Winter Spice.",
         "button_label": "Shop the Christmas collection",
-        "button_link": "/collections/all",
+        "button_link": "/collections/limited-edition-christmas-collection",
         "button2_label": "Our story",
         "button2_link": ""
       }
@@ -35,6 +35,19 @@
         "columns": 4,
         "button_label": "Shop all",
         "bg": "ivory"
+      }
+    },
+    "featured_christmas": {
+      "type": "featured-collection",
+      "settings": {
+        "eyebrow": "Limited Edition",
+        "heading": "The Christmas Collection",
+        "text": "Frosted Pine & Winter Spice, poured in limited batches for the season.",
+        "collection": "limited-edition-christmas-collection",
+        "products_count": 2,
+        "columns": 2,
+        "button_label": "Shop the collection",
+        "bg": "alt"
       }
     },
     "highlights": {
@@ -92,7 +105,7 @@
             "image": "shopify://shop_images/Snow-Dusted_Pinecones_and_Evergreen_Branches.png",
             "title": "Fresh & green",
             "subtitle": "Forest Sage",
-            "link": "/collections/all"
+            "link": "/products/forest-sage"
           }
         },
         "f2": {
@@ -101,7 +114,7 @@
             "image": "shopify://shop_images/4654de16-695d-4db4-880b-660108ae7d42.png",
             "title": "Dark & cozy",
             "subtitle": "Midnight Espresso",
-            "link": "/collections/all"
+            "link": "/products/midnight-espresso"
           }
         },
         "f3": {
@@ -110,7 +123,7 @@
             "image": "shopify://shop_images/Snow-Kissed_Blossoms_and_Rosebud.png",
             "title": "Soft & floral",
             "subtitle": "Vanilla Orchid",
-            "link": "/collections/all"
+            "link": "/products/vanilla-orchid"
           }
         },
         "f4": {
@@ -119,7 +132,7 @@
             "image": "shopify://shop_images/Oud_Wood_and_Saffron_Smoke.png",
             "title": "Deep & luxurious",
             "subtitle": "Oud Saffron",
-            "link": "/collections/all"
+            "link": "/products/oud-saffron"
           }
         }
       },
@@ -147,7 +160,8 @@
           "settings": {
             "image": "shopify://shop_images/Cozy_Forest_Sage_Candle_Still_Life.png",
             "title": "Air",
-            "text": "Air gives us freedom."
+            "text": "Air gives us freedom.",
+            "link": "/products/forest-sage"
           }
         },
         "e2": {
@@ -155,7 +169,8 @@
           "settings": {
             "image": "shopify://shop_images/Midnight_Espresso_Candle_Still_Life.png",
             "title": "Earth",
-            "text": "Earth gives us grounding."
+            "text": "Earth gives us grounding.",
+            "link": "/products/midnight-espresso"
           }
         },
         "e3": {
@@ -163,7 +178,8 @@
           "settings": {
             "image": "shopify://shop_images/Vanilla_Orchid_Candle_by_the_Water.png",
             "title": "Water",
-            "text": "Water gives us peace."
+            "text": "Water gives us peace.",
+            "link": "/products/vanilla-orchid"
           }
         },
         "e4": {
@@ -171,7 +187,8 @@
           "settings": {
             "image": "shopify://shop_images/Luxurious_Oud_and_Saffron_Candle_Glow.png",
             "title": "Fire",
-            "text": "Fire gives us passion."
+            "text": "Fire gives us passion.",
+            "link": "/products/oud-saffron"
           }
         }
       },
@@ -195,21 +212,24 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Cozy_Christmas_Candle_Display.png",
-            "alt": ""
+            "alt": "",
+            "link": "/products/christmas-combo-frosted-pine-winter-spice-pack-of-2"
           }
         },
         "g2": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Vanilla_Orchid_Candle_Bedside_Glow.png",
-            "alt": ""
+            "alt": "",
+            "link": "/products/vanilla-orchid"
           }
         },
         "g3": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Midnight_Espresso_by_the_Fireside.png",
-            "alt": ""
+            "alt": "",
+            "link": "/products/midnight-espresso"
           }
         }
       },
@@ -247,7 +267,7 @@
             "rating": 5,
             "quote": "It changed how my evenings feel. The room is warmer the moment it is lit.",
             "name": "Customer name",
-            "product": "Amber"
+            "product": "Forest Sage"
           }
         },
         "r2": {
@@ -256,7 +276,7 @@
             "rating": 5,
             "quote": "The jar looks as good as it smells. It lives on my coffee table now.",
             "name": "Customer name",
-            "product": "Cherry Blossom"
+            "product": "Vanilla Orchid"
           }
         },
         "r3": {
@@ -265,7 +285,7 @@
             "rating": 5,
             "quote": "A gift I wish I had kept for myself. Elegant from the label to the lid.",
             "name": "Customer name",
-            "product": "Royal Rose"
+            "product": "Oud Saffron"
           }
         }
       },
@@ -294,6 +314,7 @@
   "order": [
     "hero",
     "featured",
+    "featured_christmas",
     "highlights",
     "families",
     "elements",
