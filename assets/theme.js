@@ -43,13 +43,22 @@
     return fetch(window.Shopify.routes.root + '?sections=cart-drawer,header')
       .then(function (r) { return r.json(); })
       .then(function (s) {
-        ['cart-drawer', 'header'].forEach(function (id) {
-          var host = document.getElementById('shopify-section-' + id);
-          if (!host || !s[id]) return;
-          var doc = new DOMParser().parseFromString(s[id], 'text/html');
-          var fresh = doc.getElementById('shopify-section-' + id);
-          if (fresh) host.innerHTML = fresh.innerHTML;
-        });
+        /* Sections inside a section group get ids like shopify-section-sections--123__cart-drawer,
+           so never look them up by 'shopify-section-cart-drawer'. Target the inner elements instead. */
+        var parse = function (html) { return new DOMParser().parseFromString(html, 'text/html'); };
+        if (s['cart-drawer']) {
+          var freshDrawer = parse(s['cart-drawer']).getElementById('cart-drawer');
+          var liveDrawer = document.getElementById('cart-drawer');
+          if (freshDrawer && liveDrawer) liveDrawer.innerHTML = freshDrawer.innerHTML; /* keeps the .open class */
+        }
+        if (s['header']) {
+          var freshCount = parse(s['header']).querySelector('[data-cart-count]');
+          $$('[data-cart-count]').forEach(function (el) {
+            if (!freshCount) return;
+            el.textContent = freshCount.textContent;
+            el.hidden = freshCount.hasAttribute('hidden');
+          });
+        }
         if (openDrawer) openEl('cart-drawer');
         document.dispatchEvent(new CustomEvent('cart:updated'));
       });
