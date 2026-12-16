@@ -89,6 +89,7 @@
         "f1": {
           "type": "family",
           "settings": {
+            "image": "shopify://shop_images/Snow-Kissed_Blossoms_and_Rosebud.png",
             "title": "Floral & soft",
             "subtitle": "Cherry Blossom · Royal Rose",
             "link": "/collections/all"
@@ -97,6 +98,7 @@
         "f2": {
           "type": "family",
           "settings": {
+            "image": "shopify://shop_images/Cozy_Citrus_and_Cinnamon_Holiday_Still_Life.png",
             "title": "Warm & rich",
             "subtitle": "Amber",
             "link": "/collections/all"
@@ -105,6 +107,7 @@
         "f3": {
           "type": "family",
           "settings": {
+            "image": "shopify://shop_images/Snow-Dusted_Pinecones_and_Evergreen_Branches.png",
             "title": "Earthy & woody",
             "subtitle": "Patchouli",
             "link": "/collections/all"
@@ -181,18 +184,21 @@
         "g1": {
           "type": "image",
           "settings": {
+            "image": "shopify://shop_images/Warm_Winter_Candle_Breakfast.png",
             "alt": ""
           }
         },
         "g2": {
           "type": "image",
           "settings": {
+            "image": "shopify://shop_images/Royal_Rose_Holiday_Table_Glow.png",
             "alt": ""
           }
         },
         "g3": {
           "type": "image",
           "settings": {
+            "image": "shopify://shop_images/Cozy_Oud_Candle_Winter_Still_Life.png",
             "alt": ""
           }
         }
