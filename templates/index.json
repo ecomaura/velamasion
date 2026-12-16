@@ -30,7 +30,7 @@
         "eyebrow": "Shop",
         "heading": "The Signature Collection",
         "text": "Four fragrances, each built around a feeling.",
-        "collection": "",
+        "collection": "signature-collection",
         "products_count": 4,
         "columns": 4,
         "button_label": "Shop all",
