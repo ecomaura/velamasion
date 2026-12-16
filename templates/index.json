@@ -98,7 +98,7 @@
         "f2": {
           "type": "family",
           "settings": {
-            "image": "shopify://shop_images/Luxurious_Amber_Candle_by_the_Fire.png",
+            "image": "shopify://shop_images/4654de16-695d-4db4-880b-660108ae7d42.png",
             "title": "Dark & cozy",
             "subtitle": "Midnight Espresso",
             "link": "/collections/all"
@@ -116,18 +116,9 @@
         "f4": {
           "type": "family",
           "settings": {
-            "image": "shopify://shop_images/Warm_Oud_Patchouli_Holiday_Candle.png",
+            "image": "shopify://shop_images/Oud_Wood_and_Saffron_Smoke.png",
             "title": "Deep & luxurious",
             "subtitle": "Oud Saffron",
-            "link": "/collections/all"
-          }
-        },
-        "f5": {
-          "type": "family",
-          "settings": {
-            "image": "shopify://shop_images/Cozy_Citrus_and_Cinnamon_Holiday_Still_Life.png",
-            "title": "Limited Edition Christmas",
-            "subtitle": "Frosted Pine · Winter Spice",
             "link": "/collections/all"
           }
         }
@@ -136,14 +127,13 @@
         "f1",
         "f2",
         "f3",
-        "f4",
-        "f5"
+        "f4"
       ],
       "settings": {
         "eyebrow": "Find your fragrance",
         "heading": "More than a fragrance. A feeling.",
         "text": "Four signature scents, plus a limited edition Christmas pair. Each candle is built around a feeling. Choose the atmosphere your space needs.",
-        "image": "shopify://shop_images/Luxurious_Christmas_Candlelight_Still_Life.png",
+        "image": "shopify://shop_images/Velvet_Glow_Candle_Collection.png",
         "caption": "",
         "image_left": false,
         "bg": "ivory"
