@@ -132,6 +132,7 @@
         "e1": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/Elegant_Cherry_Blossom_Candle_Display.png",
             "title": "Air",
             "text": "Air gives us freedom."
           }
@@ -139,6 +140,7 @@
         "e2": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/Warm_Oud_Patchouli_Holiday_Candle.png",
             "title": "Earth",
             "text": "Earth gives us grounding."
           }
@@ -146,6 +148,7 @@
         "e3": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/Velvet_Rose_Candle_by_Candlelight.png",
             "title": "Water",
             "text": "Water gives us peace."
           }
@@ -153,6 +156,7 @@
         "e4": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/Luxurious_Amber_Candle_by_the_Fire.png",
             "title": "Fire",
             "text": "Fire gives us passion."
           }
