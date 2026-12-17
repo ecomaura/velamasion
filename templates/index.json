@@ -81,8 +81,8 @@
           "type": "item",
           "settings": {
             "icon": "gift",
-            "title": "Free shipping",
-            "text": "On orders above ₹999"
+            "title": "Free delivery",
+            "text": "On all orders"
           }
         }
       },

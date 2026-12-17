@@ -8,8 +8,8 @@
         {%- assign pct = cart.total_price | times: 100 | divided_by: threshold -%}
         {%- if pct > 100 %}{% assign pct = 100 %}{% endif -%}
         <div class="ship-bar">
-          {%- if remaining > 0 -%}Add <strong>{{ remaining | money_without_trailing_zeros }}</strong> more for complimentary shipping.
-          {%- else -%}<strong>You've unlocked complimentary shipping.</strong>{%- endif -%}
+          {%- if remaining > 0 -%}Add <strong>{{ remaining | money_without_trailing_zeros }}</strong> more for free delivery.
+          {%- else -%}<strong>You've unlocked free delivery.</strong>{%- endif -%}
           <div class="ship-track"><i style="width:{{ pct }}%"></i></div>
         </div>
       {%- endif -%}

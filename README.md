@@ -34,9 +34,9 @@ Edits made in the Shopify code editor are committed back to the connected branch
 5. **Collections.** Create a collection (for example "Signature Collection") and select it in the homepage *Featured collection* section.
 6. **Product subtitle (optional).** Add a product metafield `custom.subtitle` (single line text) for the italic line under each product name. Without it, the product type is shown.
 7. **Filters.** Collection filters come from the free **Search & Discovery** app.
-8. **Free shipping bar.** Theme settings → *Cart*. Set the threshold in your shop currency (0 hides it).
+8. **Free delivery.** Delivery is free on all orders. Theme settings → *Cart* has a threshold (0 = no minimum, progress bar hidden). Make sure your Shopify shipping rates are also set to ₹0.
 9. **Newsletter.** Sign-ups create customers tagged `newsletter`.
-10. **Placeholder copy.** The sample reviews, "7 oz soy wax", "Poured in India" and ₹999 shipping text are defaults carried over from the original site. Edit them in the editor.
+10. **Placeholder copy.** The sample reviews, "7 oz soy wax", "Poured in India" text are defaults carried over from the original site. Edit them in the editor.
 
 ## Structure
 

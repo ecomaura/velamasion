@@ -230,15 +230,15 @@
       {
         "type": "number",
         "id": "free_shipping_threshold",
-        "label": "Free shipping above (shop currency)",
-        "info": "Shows a progress message in the cart. Set 0 to hide.",
-        "default": 999
+        "label": "Free delivery above (shop currency)",
+        "info": "Shows a progress message in the cart. Set 0 for free delivery on all orders (hides the message).",
+        "default": 0
       },
       {
         "type": "textarea",
         "id": "cart_note_text",
         "label": "Cart note",
-        "default": "Shipping and taxes are calculated at checkout."
+        "default": "Free delivery on all orders. Taxes calculated at checkout."
       }
     ]
   },

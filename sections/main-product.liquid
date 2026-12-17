@@ -33,7 +33,7 @@
       <nav class="crumb" aria-label="Breadcrumb"><a href="{{ routes.all_products_collection_url }}">Shop</a>{%- if collection %} / <a href="{{ collection.url }}">{{ collection.title }}</a>{%- endif -%}</nav>
       <h1>{{ product.title }}</h1>
       <div data-price>{% render 'price', product: product, variant: current_variant %}</div>
-      <p class="pdp-tax">{% if cart.taxes_included %}Tax included. {% endif %}Shipping calculated at checkout.</p>
+      <p class="pdp-tax">{% if cart.taxes_included %}Tax included. {% endif %}Free delivery on all orders.</p>
 
       {%- form 'product', product, id: form_id, class: 'pdp-form', data-ajax-cart: 'true' -%}
         <input type="hidden" name="id" value="{{ current_variant.id }}">
