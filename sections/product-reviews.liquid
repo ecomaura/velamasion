@@ -1,0 +1,100 @@
+{%- liquid
+  assign total = 0
+  for block in section.blocks
+    assign total = total | plus: block.settings.rating
+  endfor
+  assign count = section.blocks.size
+  if count > 0
+    assign average = total | times: 1.0 | divided_by: count | round: 1
+  endif
+  assign form_open = false
+  if form.posted_successfully? or form.errors
+    assign form_open = true
+  endif
+-%}
+<section class="section bg-{{ section.settings.bg }}" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<span class="eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
+        <h2>{{ section.settings.heading }}</h2>
+        {%- if count > 0 -%}
+          <p class="rv-summary"><span class="stars" aria-hidden="true">{% for i in (1..5) %}{% if i <= average %}★{% else %}☆{% endif %}{% endfor %}</span> <b>{{ average }}</b> out of 5 · {{ count }} review{% if count != 1 %}s{% endif %}</p>
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- if count > 0 -%}
+      <div class="revs">
+        {%- for block in section.blocks -%}
+          <figure class="rev" {{ block.shopify_attributes }}>
+            <div class="stars" role="img" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}</div>
+            {%- if block.settings.title != blank -%}<h3 class="rev-title">{{ block.settings.title }}</h3>{%- endif -%}
+            <blockquote>“{{ block.settings.quote }}”</blockquote>
+            <figcaption><b>{{ block.settings.name }}</b><em>{{ block.settings.location }}{% if block.settings.location != blank %} · {% endif %}Verified buyer</em></figcaption>
+          </figure>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+    <details class="rv-add" id="write-review" {% if form_open %}open{% endif %}>
+      <summary class="btn btn--solid">Write a review</summary>
+      <div class="rv-form-wrap">
+        {%- form 'contact', id: 'ReviewForm', class: 'rv-form' -%}
+          {%- if form.posted_successfully? -%}
+            <p class="form-msg" role="status">Thank you for your review. We read every one, and approved reviews appear here shortly.</p>
+          {%- endif -%}
+          {%- if form.errors -%}
+            <p class="form-msg form-msg--error" role="alert">{{ form.errors | default_errors }}</p>
+          {%- endif -%}
+          <input type="hidden" name="contact[Type]" value="Product review">
+          <input type="hidden" name="contact[Product]" value="{{ product.title }}">
+          <input type="hidden" name="contact[Product URL]" value="{{ shop.url }}{{ product.url }}">
+
+          <fieldset class="rv-rating">
+            <legend>Your rating</legend>
+            <div class="rv-stars">
+              {%- for i in (1..5) reversed -%}
+                <input type="radio" id="rv-star-{{ i }}" name="contact[Rating]" value="{{ i }} out of 5" {% if i == 5 %}required{% endif %}>
+                <label for="rv-star-{{ i }}" title="{{ i }} star{% if i > 1 %}s{% endif %}"><span aria-hidden="true">★</span><span class="visually-hidden">{{ i }} star{% if i > 1 %}s{% endif %}</span></label>
+              {%- endfor -%}
+            </div>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field"><label for="rv-name">Name</label><input id="rv-name" name="contact[name]" required autocomplete="name" placeholder="e.g. Priya Sharma" value="{% if form.name %}{{ form.name }}{% elsif customer %}{{ customer.name }}{% endif %}"></div>
+            <div class="field"><label for="rv-email">Email</label><input id="rv-email" type="email" name="contact[email]" required autocomplete="email" placeholder="Not shown publicly" value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"></div>
+          </div>
+          <div class="field"><label for="rv-city">City (optional)</label><input id="rv-city" name="contact[City]" autocomplete="address-level2" placeholder="e.g. Jaipur"></div>
+          <div class="field"><label for="rv-title">Review title</label><input id="rv-title" name="contact[Title]" placeholder="Sum it up in a few words"></div>
+          <div class="field"><label for="rv-body">Your review</label><textarea id="rv-body" name="contact[body]" rows="5" required placeholder="What did you love about this candle?">{{ form.body }}</textarea></div>
+          <button class="btn btn--solid" type="submit">Submit review</button>
+        {%- endform -%}
+      </div>
+    </details>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Product reviews",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Reviews" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Customer reviews" },
+    { "type": "select", "id": "bg", "label": "Background", "default": "ivory", "options": [
+      { "value": "ivory", "label": "Ivory" }, { "value": "alt", "label": "Deeper ivory" } ] }
+  ],
+  "blocks": [
+    {
+      "type": "review", "name": "Review", "limit": 9,
+      "settings": [
+        { "type": "range", "id": "rating", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "textarea", "id": "quote", "label": "Review", "default": "Beautiful candle, lovely fragrance." },
+        { "type": "text", "id": "name", "label": "Name", "default": "Priya Sharma" },
+        { "type": "text", "id": "location", "label": "City", "default": "Mumbai" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Product reviews", "blocks": [{ "type": "review" }, { "type": "review" }, { "type": "review" }] }]
+}
+{% endschema %}
