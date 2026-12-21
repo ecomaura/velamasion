@@ -6,7 +6,7 @@
   {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
   <div class="hero-btns">
     {%- if section.settings.button_label != blank -%}<a class="btn {% if full %}btn--gold{% else %}btn--solid{% endif %}" href="{{ section.settings.button_link | default: '#' }}">{{ section.settings.button_label }}</a>{%- endif -%}
-    {%- if section.settings.button2_label != blank -%}<a class="btn {% if full %}btn--light{% endif %}" href="{{ section.settings.button2_link | default: '#' }}">{{ section.settings.button2_label }}</a>{%- endif -%}
+    {%- if section.settings.button2_label != blank -%}<a class="btn {% if full %}btn--light{% endif %}" href="{{ section.settings.button2_link | default: '#our-story' }}">{{ section.settings.button2_label }}</a>{%- endif -%}
   </div>
 {%- endcapture -%}
 

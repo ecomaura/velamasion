@@ -1,4 +1,4 @@
-<section class="section bg-{{ section.settings.bg }}">
+<section class="section bg-{{ section.settings.bg }}"{% if section.id contains 'story' %} id="our-story" style="scroll-margin-top:80px"{% endif %}>
   <div class="container split{% if section.settings.image_left %} split--flip{% endif %}">
     <div>
       {%- if section.settings.eyebrow != blank -%}<span class="eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
