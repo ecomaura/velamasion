@@ -1,11 +1,18 @@
 {%- liquid
   assign total = 0
+  assign count = 0
+  assign rated = 0
   for block in section.blocks
-    assign total = total | plus: block.settings.rating
+    if block.settings.product == blank or block.settings.product.handle == product.handle
+      assign count = count | plus: 1
+      if block.settings.rating > 0
+        assign rated = rated | plus: 1
+        assign total = total | plus: block.settings.rating
+      endif
+    endif
   endfor
-  assign count = section.blocks.size
-  if count > 0
-    assign average = total | times: 1.0 | divided_by: count | round: 1
+  if rated > 0
+    assign average = total | times: 1.0 | divided_by: rated | round: 1
   endif
   assign form_open = false
   if form.posted_successfully? or form.errors
@@ -18,8 +25,8 @@
       <div>
         {%- if section.settings.eyebrow != blank -%}<span class="eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
         <h2>{{ section.settings.heading }}</h2>
-        {%- if count > 0 -%}
-          <p class="rv-summary"><span class="stars" aria-hidden="true">{% for i in (1..5) %}{% if i <= average %}★{% else %}☆{% endif %}{% endfor %}</span> <b>{{ average }}</b> out of 5 · {{ count }} review{% if count != 1 %}s{% endif %}</p>
+        {%- if rated > 0 -%}
+          <p class="rv-summary"><span class="stars" aria-hidden="true">{% for i in (1..5) %}{% if i <= average %}★{% else %}☆{% endif %}{% endfor %}</span> <b>{{ average }}</b> out of 5 · {{ rated }} rating{% if rated != 1 %}s{% endif %}</p>
         {%- endif -%}
       </div>
     </div>
@@ -27,12 +34,14 @@
     {%- if count > 0 -%}
       <div class="revs">
         {%- for block in section.blocks -%}
+          {%- if block.settings.product == blank or block.settings.product.handle == product.handle -%}
           <figure class="rev" {{ block.shopify_attributes }}>
-            <div class="stars" role="img" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}</div>
+            {%- if block.settings.rating > 0 -%}<div class="stars" role="img" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}</div>{%- endif -%}
             {%- if block.settings.title != blank -%}<h3 class="rev-title">{{ block.settings.title }}</h3>{%- endif -%}
             <blockquote>“{{ block.settings.quote }}”</blockquote>
-            <figcaption><b>{{ block.settings.name }}</b><em>{{ block.settings.location }}{% if block.settings.location != blank %} · {% endif %}Verified buyer</em></figcaption>
+            <figcaption><b>{{ block.settings.name }}</b>{% if block.settings.location != blank %}<em>{{ block.settings.location }}</em>{% endif %}</figcaption>
           </figure>
+          {%- endif -%}
         {%- endfor -%}
       </div>
     {%- endif -%}
@@ -87,11 +96,12 @@
     {
       "type": "review", "name": "Review", "limit": 9,
       "settings": [
-        { "type": "range", "id": "rating", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
+        { "type": "range", "id": "rating", "label": "Stars (0 hides them)", "min": 0, "max": 5, "step": 1, "default": 5 },
         { "type": "text", "id": "title", "label": "Title" },
         { "type": "textarea", "id": "quote", "label": "Review", "default": "Beautiful candle, lovely fragrance." },
         { "type": "text", "id": "name", "label": "Name", "default": "Priya Sharma" },
-        { "type": "text", "id": "location", "label": "City", "default": "Mumbai" }
+        { "type": "text", "id": "location", "label": "City", "default": "Mumbai" },
+        { "type": "product", "id": "product", "label": "Show only on this product" }
       ]
     }
   ],

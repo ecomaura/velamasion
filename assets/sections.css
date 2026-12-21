@@ -319,3 +319,4 @@ table.acct-table{width:100%;border-collapse:collapse;font-size:.92rem}
 .rv-stars label:hover,.rv-stars label:hover~label,.rv-stars input:checked~label{color:var(--c-accent)}
 .rv-stars input:focus-visible+label{outline:2px solid var(--c-primary);outline-offset:3px}
 @media(max-width:520px){.rv-form .field-row{grid-template-columns:1fr}}
+.revs:has(>.rev:only-child){grid-template-columns:minmax(0,560px);justify-content:center}

@@ -264,40 +264,20 @@
         "r1": {
           "type": "review",
           "settings": {
-            "rating": 5,
-            "quote": "It changed how my evenings feel. The room is warmer the moment it is lit.",
-            "name": "Priya Sharma",
+            "rating": 0,
+            "quote": "I've burned my Forest Sage candle for 30 hours, and it has a lovely aroma.",
+            "name": "Prafulla Shetty",
             "product": "Forest Sage"
-          }
-        },
-        "r2": {
-          "type": "review",
-          "settings": {
-            "rating": 5,
-            "quote": "The jar looks as good as it smells. It lives on my coffee table now.",
-            "name": "Rohan Mehta",
-            "product": "Vanilla Orchid"
-          }
-        },
-        "r3": {
-          "type": "review",
-          "settings": {
-            "rating": 5,
-            "quote": "A gift I wish I had kept for myself. Elegant from the label to the lid.",
-            "name": "Ananya Iyer",
-            "product": "Oud Saffron"
           }
         }
       },
       "block_order": [
-        "r1",
-        "r2",
-        "r3"
+        "r1"
       ],
       "settings": {
         "eyebrow": "Testimonials",
         "heading": "Kind words",
-        "text": "Sample reviews. Replace with your own.",
+        "text": "",
         "bg": "ivory"
       }
     },

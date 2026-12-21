@@ -47,49 +47,17 @@
         "r1": {
           "type": "review",
           "settings": {
-            "rating": 5,
-            "title": "Makes the whole room feel warm",
-            "quote": "The fragrance fills my living room without being overpowering. It burns evenly and the jar is gorgeous enough to keep.",
-            "name": "Priya Sharma",
-            "location": "Mumbai"
-          }
-        },
-        "r2": {
-          "type": "review",
-          "settings": {
-            "rating": 5,
-            "title": "Perfect festive gift",
-            "quote": "Gifted this to my sister for Diwali and she has already ordered two more. The packaging felt truly premium.",
-            "name": "Rohan Mehta",
-            "location": "Jaipur"
-          }
-        },
-        "r3": {
-          "type": "review",
-          "settings": {
-            "rating": 4,
-            "title": "Lovely scent, long burn",
-            "quote": "Lit it every evening for a week and the throw is still lovely. I only wish there were a bigger size.",
-            "name": "Ananya Iyer",
-            "location": "Bengaluru"
-          }
-        },
-        "r4": {
-          "type": "review",
-          "settings": {
-            "rating": 5,
-            "title": "My evening ritual",
-            "quote": "Chai, a book and this candle. That is my favourite hour of the day now.",
-            "name": "Kavya Nair",
-            "location": "Kochi"
+            "rating": 0,
+            "quote": "I've burned my Forest Sage candle for 30 hours, and it has a lovely aroma.",
+            "name": "Prafulla Shetty",
+            "title": "",
+            "location": "",
+            "product": "forest-sage"
           }
         }
       },
       "block_order": [
-        "r1",
-        "r2",
-        "r3",
-        "r4"
+        "r1"
       ],
       "settings": {
         "eyebrow": "Reviews",

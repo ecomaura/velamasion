@@ -8,7 +8,7 @@
     <div class="revs">
       {%- for block in section.blocks -%}
         <figure class="rev" {{ block.shopify_attributes }}>
-          <div class="stars" role="img" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}</div>
+          {%- if block.settings.rating > 0 -%}<div class="stars" role="img" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}</div>{%- endif -%}
           <blockquote>“{{ block.settings.quote }}”</blockquote>
           <figcaption><b>{{ block.settings.name }}</b><em>{{ block.settings.product }}</em></figcaption>
         </figure>
@@ -30,7 +30,7 @@
     {
       "type": "review", "name": "Review", "limit": 6,
       "settings": [
-        { "type": "range", "id": "rating", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
+        { "type": "range", "id": "rating", "label": "Stars (0 hides them)", "min": 0, "max": 5, "step": 1, "default": 5 },
         { "type": "textarea", "id": "quote", "label": "Quote", "default": "It changed how my evenings feel. The room is warmer the moment it is lit." },
         { "type": "text", "id": "name", "label": "Name", "default": "Priya Sharma" },
         { "type": "text", "id": "product", "label": "Product", "default": "Amber" }
